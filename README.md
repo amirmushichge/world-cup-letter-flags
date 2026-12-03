@@ -10,6 +10,8 @@ An interactive, open-source creative-coding study for the 2026 football World Cu
 
 Each flag is rendered from the letters in the complete names of its 26-player tournament squad. The glyphs hang on individually simulated threads: brush through them with a pointer or finger and the impulse travels down the strand before settling under gravity.
 
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-world-cup-letter-flags). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-world-cup-letter-flags) and [X](https://x.com/AmirMushich).
+
 ## Run locally
 
 Requirements: Node.js 22 or newer and npm.
